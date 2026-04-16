@@ -1,0 +1,101 @@
+#---------------------------------------------------------
+# Core Project Ignores
+#---------------------------------------------------------
+.env
+/vendor/
+/node_modules/
+/writable/*
+!/writable/index.html
+!/writable/.gitkeep
+
+#---------------------------------------------------------
+# Operating System Specific
+#---------------------------------------------------------
+# OS X
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msm
+*.msp
+*.lnk
+
+# Linux
+*~
+.directory
+.Trash-*
+
+#---------------------------------------------------------
+# Writable Directory Sub-Folders
+# (Keeps the folders via index.html but ignores contents)
+#---------------------------------------------------------
+/writable/cache/*
+!/writable/cache/index.html
+
+/writable/logs/*
+!/writable/logs/index.html
+
+/writable/session/*
+!/writable/session/index.html
+
+/writable/uploads/*
+!/writable/uploads/index.html
+
+/writable/debugbar/*
+!/writable/debugbar/index.html
+
+php_errors.log
+
+#---------------------------------------------------------
+# Development & IDEs
+#---------------------------------------------------------
+# JetBrains (PhpStorm, etc.)
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+.phpintel
+
+# NetBeans
+/nbproject/
+/build/
+/nbbuild/
+/dist/
+/nbdist/
+/nbactions.xml
+/nb-configuration.xml
+/.nb-gradle/
+
+#---------------------------------------------------------
+# Testing & Documentation
+#---------------------------------------------------------
+/tests/coverage*
+/phpunit
+/results/
+/phpunit*.xml
+
+/user_guide_src/build/*
+/user_guide_src/cilexer/build/*
+/user_guide_src/cilexer/dist/*
+/user_guide_src/cilexer/pycilexer.egg-info/*
+
+#---------------------------------------------------------
+# Misc
+#---------------------------------------------------------
+_modules/
+.php-version
+.vagrant
+Vagrantfile
